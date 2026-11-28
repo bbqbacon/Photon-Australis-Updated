@@ -12,22 +12,23 @@
 
 ---
 
-##  Previews
+## Previews
 
-### Additional Showcase (2026-11-28)
 
-| 2014 Dark | 2020 Dark |
+| 2014 Dark Theme | 2020 Dark Theme |
 | :---: | :---: |
 | <img width="1563" height="1192" alt="Screenshot 2026-11-28 110053" src="https://github.com/user-attachments/assets/08e53f14-d201-4951-92e2-4f94fdbde748" /> | <img width="1583" height="1218" alt="Screenshot 2026-11-28 110140" src="https://github.com/user-attachments/assets/15fdec79-69de-4bbb-ad21-56b844a6a340" /> |
 
-| 2014 Light | 2020 Light |
+| 2014 Light Theme | 2020 Light Theme |
 | :---: | :---: |
-| <img width="1574" height="1210" alt="Screenshot 2026-11-28 110256" src="https://github.com/user-attachments/assets/733ec341-926e-47cb-9309-771dfc518881" /> | <img width="1585" height="1226" alt="Screenshot 2026-11-28 110359" src="https://github.com/user-attachments/assets/1f460f26-e746-4dd5-bde6-066eab29546a" /> |
+| <img width="1585" height="1226" alt="Screenshot 2026-11-28 110359" src="https://github.com/user-attachments/assets/1f460f26-e746-4dd5-bde6-066eab29546a" /> | <img width="1574" height="1210" alt="Screenshot 2026-11-28 110256" src="https://github.com/user-attachments/assets/733ec341-926e-47cb-9309-771dfc518881" /> |
 
 <details>
-<summary><b>🕰️ View Original Photon-Australis Reference</b></summary>
+<summary><b>  View Original Photon-Australis Reference</b></summary>
 <br>
 <img width="2048" height="1280" alt="image" src="https://github.com/user-attachments/assets/9dec21b4-dab7-4565-891f-0ee5a173c743" />
+<br><br>
+<img width="1973" height="1540" alt="screen-1" src="https://github.com/user-attachments/assets/a855af96-4e66-4784-a529-127dba82b3d8" />
 </details>
 
 ---
