@@ -1,26 +1,55 @@
-# Photon-Australis-Updated
-Updating wilfredwee's Photon Australis theme :]
+<div align="center">
 
-For more customization go to wavefox's github link https://github.com/QNetITQ/WaveFox
+# <img width="36" height="36" align="absmiddle" alt="Green Firefox-Style Circular Logo(1)" src="https://github.com/user-attachments/assets/3c213d04-43ff-4f8c-be9d-ad24dbb395bf" /> Photon-Australis-Updated
 
-Original https://github.com/wilfredwee/photon-australis
+**Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-australis) theme for modern Firefox, built on [WaveFox](https://github.com/QNetITQ/WaveFox) :]**
+
+[![Firefox CSS](https://img.shields.io/badge/Firefox-CSS_Theme-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/bbqbacon/Photon-Australis-Updated/releases)
+[![WaveFox](https://img.shields.io/badge/Base-WaveFox-20123A?style=for-the-badge)](https://github.com/QNetITQ/WaveFox)
+[![Release](https://img.shields.io/github/v/release/bbqbacon/Photon-Australis-Updated?style=for-the-badge&color=0060DF)](https://github.com/bbqbacon/Photon-Australis-Updated/releases)
+
+</div>
+
+---
+
+##  Previews
+
+### Additional Showcase (2026-11-28)
+
+| 2014 Dark | 2020 Dark |
+| :---: | :---: |
+| <img width="1563" height="1192" alt="Screenshot 2026-11-28 110053" src="https://github.com/user-attachments/assets/08e53f14-d201-4951-92e2-4f94fdbde748" /> | <img width="1583" height="1218" alt="Screenshot 2026-11-28 110140" src="https://github.com/user-attachments/assets/15fdec79-69de-4bbb-ad21-56b844a6a340" /> |
+
+| 2014 Light | 2020 Light |
+| :---: | :---: |
+| <img width="1574" height="1210" alt="Screenshot 2026-11-28 110256" src="https://github.com/user-attachments/assets/733ec341-926e-47cb-9309-771dfc518881" /> | <img width="1585" height="1226" alt="Screenshot 2026-11-28 110359" src="https://github.com/user-attachments/assets/1f460f26-e746-4dd5-bde6-066eab29546a" /> |
+
+<details>
+<summary><b>🕰️ View Original Photon-Australis Reference</b></summary>
+<br>
 <img width="2048" height="1280" alt="image" src="https://github.com/user-attachments/assets/9dec21b4-dab7-4565-891f-0ee5a173c743" />
+</details>
 
+---
 
-  Updated version   Theme 1
- <img width="2558" height="1373" alt="Screenshot 2026-10-30 124945" src="https://github.com/user-attachments/assets/840177cd-d9ff-4026-9ba7-6651a1e5121b" />
+## ⚙️ Installation & Setup
 
- Theme 2
- <img width="2557" height="1376" alt="Screenshot 2026-10-30 125229" src="https://github.com/user-attachments/assets/1eed3f63-7754-45de-9c8f-4cda376f678d" />
+### 1. Enable Custom User Stylesheets
+1. Open `about:config` in Firefox and accept the warning.
+2. Search for `toolkit.legacyUserProfileCustomizations.stylesheets` and set it to **`true`**.
 
-Photon dark Mode https://addons.mozilla.org/en-US/firefox/addon/photon-dark-theme_/
+### 2. Required WaveFox `about:config` Settings
+Set or create the following **Number** preferences in `about:config` so the tab curves and toolbars render properly:
 
-Photon Light Mode https://addons.mozilla.org/en-US/firefox/addon/photon-light-borderless
+| Preference | Value | Purpose |
+| :--- | :---: | :--- |
+| `WaveFox.HorizontalTabs.AttachedTabs.Shape` | **`2`** | Sets the curved Australis tab shape |
+| `WaveFox.Toolbar.Roundings` | **`1`** | Enables Photon/Australis toolbar rounding |
 
+> For more customization options, check out [WaveFox's GitHub repository](https://github.com/QNetITQ/WaveFox).
 
- the original https://github.com/wilfredwee/photon-australis
- the Australis theme https://github.com/QNetITQ/WaveFox
- and Credits to [https://www.reddit.com/r/FirefoxCSS/comments/1b4udqz/change_ff_logo_to_custom_png/ ](https://www.reddit.com/user/ResurgamS13/)
- for the the custom image script
-
-
+### 3. Apply the Theme
+1. Download the theme files from [**Releases**](https://github.com/bbqbacon/Photon-Australis-Updated/releases).
+2. Open `about:support` in Firefox, find **Profile Folder**, and click **Open Folder**.
+3. Place the downloaded `chrome` folder inside your profile directory.
+4. Restart Firefox for the changes to take effect.
