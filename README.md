@@ -33,7 +33,7 @@
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Enable Custom User Stylesheets
 1. Open `about:config` in Firefox and accept the warning.
