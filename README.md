@@ -42,11 +42,12 @@
 ### 2. Required WaveFox `about:config` Settings
 Set or create the following **Number** preferences in `about:config` so the tab curves and toolbars render properly:
 
-| Preference | Value | Purpose |
+| Preference | Value | why?|
 | :--- | :---: | :--- |
-| `WaveFox.HorizontalTabs.AttachedTabs.Shape` | **`2`** | Sets the curved Australis tab shape |
-| `WaveFox.Toolbar.Roundings` | **`1`** | Enables Photon/Australis toolbar rounding |
-
+| `WaveFox.HorizontalTabs.AttachedTabs.Shape` | **`2`** |because if you don't it will not work|
+| `WaveFox.Toolbar.Roundings` | **`1`** |because if you don't it will not work|
+| `svg.context-properties.content.enabled`|**`true`**|because if you don't it will not work|
+| `WaveFox.Icons`| **`1`** |(Required key)|
 > For more customization options, check out [WaveFox's GitHub repository](https://github.com/QNetITQ/WaveFox).
 
 ### 3. Apply the Theme
