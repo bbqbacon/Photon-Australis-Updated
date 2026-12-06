@@ -48,6 +48,7 @@ Set or create the following **Number** preferences in `about:config` so the tab 
 | `WaveFox.Toolbar.Roundings` | **`1`** |because if you don't it will not work|
 | `svg.context-properties.content.enabled`|**`true`**|because if you don't it will not work|
 | `WaveFox.Icons`| **`1`** |(Required key)|
+|`WaveFox.HorizontalTabs.AttachedTabs.Shape` |**`5`**|because if you don't it will not work|
 > For more customization options, check out [WaveFox's GitHub repository](https://github.com/QNetITQ/WaveFox).
 
 ### 3. Apply the Theme
