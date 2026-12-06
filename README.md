@@ -55,3 +55,5 @@ Set or create the following **Number** preferences in `about:config` so the tab 
 2. Open `about:support` in Firefox, find **Profile Folder**, and click **Open Folder**.
 3. Place the downloaded `chrome` folder inside your profile directory.
 4. Restart Firefox for the changes to take effect.
+
+created by photonburger
