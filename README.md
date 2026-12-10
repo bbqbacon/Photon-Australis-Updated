@@ -46,10 +46,25 @@ Set or create the following preferences in `about:config` so attached tabs, roun
 | Preference | Type | Value | Why? |
 | :--- | :---: | :---: | :--- |
 | `WaveFox.HorizontalTabs.AttachedTabs` | Boolean | **`true`** | Attaches horizontal tabs to the toolbar so tab curves/rounding apply properly |
-| `WaveFox.HorizontalTabs.AttachedTabs.Shape` | Number | **`5`** | Closest tab shape setting for this Australis/WaveFox setup |
-| `WaveFox.Toolbar.Roundings` | Number | **`1`** | Required for toolbar button and bar rounding |
-| `svg.context-properties.content.enabled` | Boolean | **`true`** | Allows SVG toolbar and menu icons to inherit theme colors properly |
-| `WaveFox.Icons` | Number | **`1`** | Enables iconized menus/context styles (`1` = `firefox-csshacks`, `2` = `Firefox-UI-Fix`) |
+| `WaveFox.HorizontalTabs.AttachedTabs.Shape` | Number | **`5`** | Closest tab shape setting (`1`–`5` supported in WaveFox) |
+| `WaveFox.Toolbar.Roundings` | Number | **`1`** | Required for toolbar button and bar rounding (`1`–`5` supported in WaveFox) |
+| `svg.context-properties.content.enabled` | Boolean | **`true`** | Required so SVG icons inherit theme colors properly |
+| `WaveFox.Icons` | Number | **`1`** | Required icon pack key (`1` = `firefox-csshacks`, `2` = `Firefox-UI-Fix` / Lepton) |
+
+#### Optional Keys (Only When `WaveFox.Icons` = `2`)
+These keys only apply when `WaveFox.Icons` is set to **`2`** (third-party `Firefox-UI-Fix` / Lepton icons):
+* `userChrome.icon.panel_full` or `userChrome.icon.panel_photon`
+* `userChrome.icon.library`
+* `userChrome.icon.panel`
+* `userChrome.icon.menu`
+* `userChrome.icon.context_menu`
+* `userChrome.icon.global_menu`
+* `userChrome.icon.global_menubar`
+* `userChrome.icon.1-25px_stroke`
+* `userChrome.icon.account_image_to_right`
+* `userChrome.icon.account_label_to_right`
+* `userChrome.icon.menu.full`
+* `userChrome.icon.global_menu.mac`
 
 > For more customization options, check out [WaveFox's GitHub repository](https://github.com/QNetITQ/WaveFox).
 
@@ -59,4 +74,3 @@ Set or create the following preferences in `about:config` so attached tabs, roun
 3. Place the `chrome` folder (containing `userChrome.css` and the `modules/` subfolder) directly inside your active profile directory—make sure the file is named `userChrome.css` and not `userChrome.css.txt`.
 4. If updating or testing on a fresh profile/VM, open `about:support` and click **Clear startup cache…**, then restart Firefox.
 
-if you see a problem say it in issues 
