@@ -72,4 +72,9 @@ These keys only apply when `WaveFox.Icons` is set to **`2`** (third-party `Firef
 2. Open `about:support` in Firefox, find **Profile Folder**, and click **Open Folder**.
 3. Place the `chrome` folder (containing `userChrome.css` and the `modules/` subfolder) directly inside your active profile directory—make sure the file is named `userChrome.css` and not `userChrome.css.txt`.
 4. If updating or testing on a fresh profile/VM, open `about:support` and click **Clear startup cache…**, then restart Firefox.
+if you need the themes that were used in previews here are the links
 
+-Photon Dark Theme [Dark Theme](https://addons.mozilla.org/hu/firefox/addon/photon-dark-theme_/)
+
+
+-Photon Light Theme[Light Theme](https://addons.mozilla.org/hu/firefox/addon/photon-light-borderless/)
