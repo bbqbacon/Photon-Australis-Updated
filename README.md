@@ -50,7 +50,6 @@ Set or create the following preferences in `about:config` so attached tabs, roun
 | `WaveFox.Toolbar.Roundings` | Number | **`1`** | Required for toolbar button and bar rounding (`1`–`5` supported in WaveFox) |
 | `svg.context-properties.content.enabled` | Boolean | **`true`** | Required so SVG icons inherit theme colors properly |
 | `WaveFox.Icons` | Number | **`1`** | Required icon pack key (`1` = `firefox-csshacks`, `2` = `Firefox-UI-Fix` / Lepton) |
-|  `browser.uidensity`| Number | **`1`** |because
 #### Optional Keys (Only When `WaveFox.Icons` = `2`)
 These keys only apply when `WaveFox.Icons` is set to **`2`** (third-party `Firefox-UI-Fix` / Lepton icons):
 * `userChrome.icon.panel_full` or `userChrome.icon.panel_photon`
