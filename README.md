@@ -2,7 +2,7 @@
 
 # <img width="36" height="36" align="absmiddle" alt="Green Firefox-Style Circular Logo(1)" src="https://github.com/user-attachments/assets/3c213d04-43ff-4f8c-be9d-ad24dbb395bf" /> Photon-Australis-Updated
 
-**Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-australis) theme for modern Firefox, built on [WaveFox](https://github.com/QNetITQ/WaveFox) :]**
+**Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-australis) theme for modern Firefox, built on [WaveFox](https://github.com/QNetITQ/WaveFox) **
 
 [![Firefox CSS](https://img.shields.io/badge/Firefox-CSS_Theme-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/bbqbacon/Photon-Australis-Updated/releases)
 [![WaveFox](https://img.shields.io/badge/Base-WaveFox-20123A?style=for-the-badge)](https://github.com/QNetITQ/WaveFox)
