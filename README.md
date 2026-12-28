@@ -79,4 +79,8 @@ if you need the themes that were used in previews here are the links
 
 -Photon Light Theme[Light Theme](https://addons.mozilla.org/hu/firefox/addon/photon-light-borderless/)
 
+
+-Photon System Default theme [System Theme](https://addons.mozilla.org/en-US/firefox/addon/classicsystemtheme/) not my work
+
+
 if you see any problems share them whit me in the issues tab please
