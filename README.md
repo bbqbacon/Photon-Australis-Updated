@@ -2,7 +2,7 @@
 
 # <img width="36" height="36" align="absmiddle" alt="Green Firefox-Style Circular Logo(1)" src="https://github.com/user-attachments/assets/3c213d04-43ff-4f8c-be9d-ad24dbb395bf" /> Photon-Australis-Updated
 
-Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-australis) theme for modern Firefox, built on [WaveFox](https://github.com/QNetITQ/WaveFox) 
+Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-australis) theme for modern Firefox, built on [WaveFox](https://github.com/QNetITQ/WaveFox)
 
 [![Firefox CSS](https://img.shields.io/badge/Firefox-CSS_Theme-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/bbqbacon/Photon-Australis-Updated/releases)
 [![WaveFox](https://img.shields.io/badge/Base-WaveFox-20123A?style=for-the-badge)](https://github.com/QNetITQ/WaveFox)
@@ -14,17 +14,16 @@ Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-au
 
 ## Previews
 
-
 | 2020 Dark Theme | 2014 Dark Theme |
 | :---: | :---: |
-| <img width="1563" height="1192" alt="Screenshot 2026-11-28 110053" src="https://github.com/user-attachments/assets/08e53f14-d201-4951-92e2-4f94fdbde748" /> | <img width="1583" height="1218" alt="Screenshot 2026-11-28 110140" src="https://github.com/user-attachments/assets/15fdec79-69de-4bbb-ad21-56b844a6a340" /> |
+| <img width="1430" height="919" alt="Screenshot 2026-12-29 000328" src="https://github.com/user-attachments/assets/82b1a6e7-259e-46d5-9023-e4f487f033ba" /> | <img width="1460" height="933" alt="Screenshot 2026-12-29 000102" src="https://github.com/user-attachments/assets/ab4fdfb6-e02b-48a3-a80f-02b16466351a" /> |
 
 | 2020 Light Theme | 2014 Light Theme |
 | :---: | :---: |
-| <img width="1585" height="1226" alt="Screenshot 2026-11-28 110359" src="https://github.com/user-attachments/assets/1f460f26-e746-4dd5-bde6-066eab29546a" /> | <img width="1574" height="1210" alt="Screenshot 2026-11-28 110256" src="https://github.com/user-attachments/assets/733ec341-926e-47cb-9309-771dfc518881" /> |
+| <img width="1431" height="942" alt="Screenshot 2026-12-29 000651" src="https://github.com/user-attachments/assets/1d8925ff-2ea0-47d5-acaf-1ef90af8b04d" /> | <img width="1427" height="895" alt="Screenshot 2026-12-29 000736" src="https://github.com/user-attachments/assets/d5a134c1-fccb-4c64-b38a-0fa998165ecc" /> |
 
 <details>
-<summary><b>  View Original Photon-Australis Reference</b></summary>
+<summary><b>View Original Photon-Australis Reference</b></summary>
 <br>
 <img width="2048" height="1280" alt="image" src="https://github.com/user-attachments/assets/9dec21b4-dab7-4565-891f-0ee5a173c743" />
 <br><br>
@@ -33,7 +32,7 @@ Updating [wilfredwee's Photon Australis](https://github.com/wilfredwee/photon-au
 
 ---
 
-##  Installation & Setup
+## Installation & Setup
 
 ### 1. Enable Custom User Stylesheets
 1. Open `about:config` in Firefox and accept the warning.
@@ -50,20 +49,21 @@ Set or create the following preferences in `about:config` so attached tabs, roun
 | `WaveFox.Toolbar.Roundings` | Number | **`1`** | Required for toolbar button and bar rounding (`1`–`5` supported in WaveFox) |
 | `svg.context-properties.content.enabled` | Boolean | **`true`** | Required so SVG icons inherit theme colors properly |
 | `WaveFox.Icons` | Number | **`1`** | Required icon pack key (`1` = `firefox-csshacks`, `2` = `Firefox-UI-Fix` / Lepton) |
+
 #### Optional Keys (Only When `WaveFox.Icons` = `2`)
 These keys only apply when `WaveFox.Icons` is set to **`2`** (third-party `Firefox-UI-Fix` / Lepton icons):
-* `userChrome.icon.panel_full` or `userChrome.icon.panel_photon`
-* `userChrome.icon.library`
-* `userChrome.icon.panel`
-* `userChrome.icon.menu`
-* `userChrome.icon.context_menu`
-* `userChrome.icon.global_menu`
-* `userChrome.icon.global_menubar`
-* `userChrome.icon.1-25px_stroke`
-* `userChrome.icon.account_image_to_right`
-* `userChrome.icon.account_label_to_right`
-* `userChrome.icon.menu.full`
-* `userChrome.icon.global_menu.mac`
+- `userChrome.icon.panel_full` or `userChrome.icon.panel_photon`
+- `userChrome.icon.library`
+- `userChrome.icon.panel`
+- `userChrome.icon.menu`
+- `userChrome.icon.context_menu`
+- `userChrome.icon.global_menu`
+- `userChrome.icon.global_menubar`
+- `userChrome.icon.1-25px_stroke`
+- `userChrome.icon.account_image_to_right`
+- `userChrome.icon.account_label_to_right`
+- `userChrome.icon.menu.full`
+- `userChrome.icon.global_menu.mac`
 
 > For more customization options, check out [WaveFox's GitHub repository](https://github.com/QNetITQ/WaveFox).
 
@@ -72,15 +72,10 @@ These keys only apply when `WaveFox.Icons` is set to **`2`** (third-party `Firef
 2. Open `about:support` in Firefox, find **Profile Folder**, and click **Open Folder**.
 3. Place the `chrome` folder (containing `userChrome.css` and the `modules/` subfolder) directly inside your active profile directory—make sure the file is named `userChrome.css` and not `userChrome.css.txt`.
 4. If updating or testing on a fresh profile/VM, open `about:support` and click **Clear startup cache…**, then restart Firefox.
-if you need the themes that were used in previews here are the links
 
--Photon Dark Theme [Dark Theme](https://addons.mozilla.org/hu/firefox/addon/photon-dark-theme_/)
+### Companion Themes Used in Previews
+- **Photon Dark Theme:** [Dark Theme](https://addons.mozilla.org/hu/firefox/addon/photon-dark-theme_/)
+- **Photon Light Theme:** [Light Theme](https://addons.mozilla.org/hu/firefox/addon/photon-light-borderless/)
+- **Photon System Default Theme:** [System Theme](https://addons.mozilla.org/en-US/firefox/addon/classicsystemtheme/) *(not my work)*
 
-
--Photon Light Theme[Light Theme](https://addons.mozilla.org/hu/firefox/addon/photon-light-borderless/)
-
-
--Photon System Default theme [System Theme](https://addons.mozilla.org/en-US/firefox/addon/classicsystemtheme/) not my work
-
-
-if you see any problems share them whit me in the issues tab please
+If you run into any issues, please report them in the **Issues** tab.
